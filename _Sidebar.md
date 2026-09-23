@@ -10,6 +10,3 @@
 - [NFRs & Technical Decisions](Non-Functional-Requirements-and-Technical-Decisions)
 
 ---
-
-**Invariants**
-`balance == Σ ledger` · exactly-once · append-only · no unmatched payment
