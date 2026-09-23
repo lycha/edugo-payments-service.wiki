@@ -17,6 +17,8 @@ Its one hard requirement drives every design decision: **each account's balance 
 | **[Architecture & Code Generation](Architecture-and-Code-Generation)** | Hexagonal / DDD layering, the C4 model, dependency injection, and the two codegen pipelines (contract→types, migrations→types). |
 | **[Payment Processes & Diagrams](Payment-Processes-and-Diagrams)** | The key components and money-movement flows — pull auto-charge, push payment, exactly-once ingestion, reconciliation, dual-operator routing, and the charge/payment state machine. |
 | **[Implemented Modules](Implemented-Modules)** | A precise, file-level description of what is actually built today: the ledger kernel, the charges sub-domain, the orchestrator, and the platform bootstrap. |
+| **[Product Decisions & Assumptions](Product-Decisions-and-Assumptions)** | Goals & non-goals, the workshop decisions that shaped scope, the assumptions the build rests on (with revisit triggers), and open items. |
+| **[NFRs & Technical Decisions](Non-Functional-Requirements-and-Technical-Decisions)** | SLAs/SLOs, the peak-load calculation, the seven correctness invariants, and the ADR-backed technical decisions. |
 
 ---
 

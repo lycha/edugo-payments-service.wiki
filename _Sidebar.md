@@ -6,6 +6,8 @@
 - [Architecture & Code Generation](Architecture-and-Code-Generation)
 - [Payment Processes & Diagrams](Payment-Processes-and-Diagrams)
 - [Implemented Modules](Implemented-Modules)
+- [Product Decisions & Assumptions](Product-Decisions-and-Assumptions)
+- [NFRs & Technical Decisions](Non-Functional-Requirements-and-Technical-Decisions)
 
 ---
 
